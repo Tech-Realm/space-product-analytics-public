@@ -1,0 +1,27 @@
+name: "tracking-plan"
+version: "1.0.0"
+category: "enterprise"
+summary: "Check that tracked events match the tracking plan (names, required props, types) and carry no personal data"
+needs: {"env": [], "tools": ["python3"]}
+tested_with: ["claude-opus-4"]
+license: "MIT"
+rights: "Our own spec, glue code and synthetic fixtures (TechRealm), MIT; upstream projects are referenced by repo + pinned version, not copied"
+status: "tested"
+public_candidate: true
+level: L2
+outcome_id: "analytics-tracking-plan"
+outcome: "Check that tracked events match the tracking plan (names, required props, types) and carry no personal data"
+inputs: "see spec/SPEC.md Steps; fixtures in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verifies: "good-events-pass; bad-events-fail"
+evidence: "outcome/results.json (run r_9bc9fbf113, route stdlib, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.16s local compute per run, API $0 (free route stdlib)"
+compatibility: "macOS 15 + Python 3.9+ (author machine); Linux expected, untested"
+routes:
+  - {"id": "stdlib", "cost": "free", "run": "python3 code/tracking_plan.py plan.json events.ndjson", "needs": {"tools": ["python3"]}}
+paid_required: false
+own_route: stdlib
+authored_by: agent:content

@@ -1,0 +1,23 @@
+{
+ "id_prefix": "EV",
+ "state_field": null,
+ "fields": {
+  "user_id": {
+   "required": true
+  },
+  "event": {
+   "enum": [
+    "visit",
+    "signup",
+    "activate",
+    "pay"
+   ],
+   "required": true
+  },
+  "at": {
+   "required": true,
+   "type": "datetime"
+  },
+  "source": {}
+ }
+}

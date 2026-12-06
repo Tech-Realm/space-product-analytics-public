@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.24
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:29:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_9bc9fbf113",
+        "secs": 0.16
+      },
+      {
+        "at": "2026-12-04T18:00:34",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_077781fa27",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T18:00:35",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_97832365c7",
+        "secs": 0.17
+      },
+      {
+        "at": "2026-12-04T18:00:35",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_142cbfece9",
+        "secs": 0.14
+      },
+      {
+        "at": "2026-12-04T18:13:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_47ef9aeb69",
+        "secs": 0.29
+      },
+      {
+        "at": "2026-12-04T18:13:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_1fbe51ef07",
+        "secs": 0.53
+      },
+      {
+        "at": "2026-12-04T18:13:40",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_269429a04c",
+        "secs": 0.49
+      },
+      {
+        "at": "2026-12-06T14:54:42",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_48539a3e0f",
+        "secs": 0.08
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "stdlib",
+    "run": "r_48539a3e0f",
+    "secs": 0.08,
+    "total": 2
+  }
+}

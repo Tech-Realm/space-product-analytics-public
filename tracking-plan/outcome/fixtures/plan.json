@@ -1,0 +1,29 @@
+{
+ "events": [
+  {
+   "name": "signup",
+   "required": {
+    "method": "string"
+   },
+   "optional": {
+    "plan": "string"
+   }
+  },
+  {
+   "name": "order_placed",
+   "required": {
+    "amount": "number",
+    "currency": "string"
+   },
+   "optional": {
+    "coupon": "string"
+   }
+  },
+  {
+   "name": "pageview",
+   "required": {
+    "path": "string"
+   }
+  }
+ ]
+}

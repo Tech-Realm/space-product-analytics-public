@@ -1,0 +1,5 @@
+checks:
+  - {"name": "good-events-pass", "run": "python3 code/tracking_plan.py outcome/fixtures/plan.json outcome/fixtures/good.ndjson", "expect_stdout": "TRACKING OK"}
+  - {"name": "bad-events-fail", "run": "python3 code/tracking_plan.py outcome/fixtures/plan.json outcome/fixtures/bad.ndjson", "expect_exit": 1, "expect_regex": "(?s)undeclared prop email.*personal data.*amount should be number.*unknown event 'purchase'"}
+rubric:
+  - "The outcome works for a real user: Check that tracked events match the tracking plan (names, required props, types) and carry no personal data"

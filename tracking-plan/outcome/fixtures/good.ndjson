@@ -1,0 +1,3 @@
+{"event": "pageview", "props": {"path": "/"}}
+{"event": "signup", "props": {"method": "phone"}}
+{"event": "order_placed", "props": {"amount": 1250, "currency": "PKR"}}

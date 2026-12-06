@@ -1,0 +1,9 @@
+id: product-analytics-public
+title: "Product analytics (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the product-analytics space: 2 complete public packs."
+license: MIT
+env: []
